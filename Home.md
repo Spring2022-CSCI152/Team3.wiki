@@ -86,6 +86,23 @@ This documentation's purpose is to present a structured and concise overview of 
 
 Playpal is designed to provide users with a convenient method of connecting and communicating with each other in order to arrange playdates for their dogs. More specifically, it is intended to provide dogs with new experiences, and to maintain or improve their social behavior, health, and happiness. This is done by providing users with a local selection of dog profiles that they can approve or skip. Information included in each profile includes the respective dog’s temperament, likes, dislikes, breed, age, and photos. This profile “matchmaking” enables users to find and select dogs they consider to be most compatible with their own dog. If any two users happen to approve each other’s dogs, they are matched and are able to communicate with each other via in-app messaging. 
 
+**2. Description**
+---
+
+### 2.1 Product Components
+       
+**2.1.1 The Client**
+
+The client will look and function similarly to the popular dating app Tinder. There will be a login, registration, matchmaking(home), user profile, and messenger page. A navigation bar that contains 3 buttons, each of which will link to and identify another page in the application, will be located at the top of the screen. Users will be able to login or register when they open the app. New users can sign up and have their profile data be stored in the applications database. Once logged in, the user will be redirected to the matchmaking page where they are shown a selection of local user profiles from which they can approve or skip. The user will be able to traverse between the matchmaking, user profile, and messenger pages of the app via the navigation bar. In the user profile page, users can edit their profile and in the messaging page users can engage with each other while also having a record of their matches and the conversations between them. 
+
+**2.1.2 Firebase Backend**
+
+Firebase is a Backend-as-a-Service (BaaS) app development platform that provides a variety of hosted backend services. Essential to this project are the following capabilities of Firebase: realtime database, authentication, and cloud storage. An important note about Firebase’s realtime database feature is that due to it being a cloud-hosted NoSQL database, stored data about users is automatically synchronized in real time to all connected devices. We do not need a dedicated server since Firebase and it’s cloud functionality will serve that purpose for us. When a user selects or ignores a profile, edits their profile, or messages one of their matches, the database will be updated and this info will sync across all devices using the application.
+
+### 2.2 Users
+
+All dog owners are the target audience of this application. Any dog can benefit from having a playdate with another dog. The dogs will be better socialized with each playdate and become familiar with and friendlier around new people and other dogs. 
+
 **3. Requirements**
 ---
 
@@ -158,9 +175,6 @@ Playpal is designed to provide users with a convenient method of connecting and 
 
 > **ID : NFR4 -- XML** 
 > * _Description_  : The mark-up language used to develop the UI for the application. 
-
-# WireFrame
-![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/Registration.png)
 
 
 
