@@ -76,6 +76,16 @@ As a dog owner after the dog walk or dog sitting I should be able to review the 
 ## Reviews
 Review consists of two parts a five star rating system and a textual interaction experience review. 
 
+**1. Introduction**
+---
+### 1.1 Purpose
+
+This documentation's purpose is to present a structured and concise overview of Playpal, an Android based mobile application that allows users(dog owners) to connect with each other. It will address the software components, requirements, features, and implementation of the application. This document is intended to aid both developers and users in better understanding Playpal. 
+
+### 1.2 Scope
+
+Playpal is designed to provide users with a convenient method of connecting and communicating with each other in order to arrange playdates for their dogs. More specifically, it is intended to provide dogs with new experiences, and to maintain or improve their social behavior, health, and happiness. This is done by providing users with a local selection of dog profiles that they can approve or skip. Information included in each profile includes the respective dog’s temperament, likes, dislikes, breed, age, and photos. This profile “matchmaking” enables users to find and select dogs they consider to be most compatible with their own dog. If any two users happen to approve each other’s dogs, they are matched and are able to communicate with each other via in-app messaging. 
+
 **3. Requirements**
 ---
 
