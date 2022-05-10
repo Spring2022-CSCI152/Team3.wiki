@@ -180,8 +180,11 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > **ID : NFR4 -- XML** 
 > * _Description_  : The mark-up language used to develop the UI for the application. 
 
-
-
+# WireFrame
+![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/Registration.png)
+![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/HomePage.png)
+![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/WireFrame%20DogWalker.png)
+![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/DogSitter.png)
 
 
 
