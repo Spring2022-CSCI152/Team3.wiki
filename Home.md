@@ -76,6 +76,79 @@ As a dog owner after the dog walk or dog sitting I should be able to review the 
 ## Reviews
 Review consists of two parts a five star rating system and a textual interaction experience review. 
 
+**3. Requirements**
+---
+
+### 3.1 Functional Requirements
+
+> **ID: FR1 -- Realtime Database for Profiles**
+> * _Description_ : The realtime database capability of Firebase will provide the ability to store user profile data and keep track of which users any particular user has approved and skipped. Each user will also have a unique ID. 
+> * _Dependency_ : N/A
+
+> **ID: FR2  -- User Registration**
+> * _Description_ : A new user can register via a form and create a profile for their dog by providing the following information : a descriptive bio, photos, weight, age, sex, breed, and temperament. Once the registration is complete the user profile data is pushed to the database. 
+> * _Dependency_ : FR1
+
+> **ID : FR3 --  User Authentication (Login)**
+> * _Description_ : An existing user can login via their username and password, or via Gmail authentication. The login credentials are matched against the database to determine correctness and to separate user accounts. 
+> * _Dependency_ : FR1, FR2
+
+> **ID: FR4 -- Edit Profile** 
+> * _Description_ : Existing users can edit their dog’s profile in order to display updated information. The user can update things such as the bio, photos, weight, age, and temperament. Breed and sex can also be changed if the user would like to match for another dog. It is not recommended for users to edit these unless the situation described occurs. Changes are reflected in the database. 
+> * _Dependency_ : FR1, FR2
+
+> **ID: FR5 -- Profile Roulette (Matchmaking)** 
+> * _Description_ : Current users will be able to approve or skip profiles one at a time and then their choices will be recorded in the database. A method will check if the user of the approved profile has also approved the current user. If there is mutual approval the users are matched and a conversation is created between them.
+> * _Dependency_ :  FR1, FR2, FR4	
+
+> **ID: FR6 -- In-App Messaging** 
+> * _Description_ : Matched users can message each other and have a record of the conversation. Users are free to message each other as they please or choose to end a conversation. Users can have multiple conversations with different users they’ve matched with.
+> * _Dependency_ : FR1, FR5
+
+> **ID : FR7 -- Navigation Links**
+> * _Description_ : Users will be able to transition between matchmaking, user profile, settings, and messaging pages of the app via a navigation bar. 
+> * _Dependency_ : N/A
+
+> **ID : FR8 -- Settings**
+> * _Description_ : Users will be able see an Account and About Us page along with a notifications ON/OFF button and Log Out feature
+> * _Dependency_ : N/A
+
+### 3.2 UI Requirements
+
+> **ID: UIR1 -- User Authentication/Registration page**
+> * _Description_ : When the application is opened, users will be prompted to either login or register via a form. New users can sign up using a valid email and will need to create a profile during registration. Existing users can log in using their username/email and password.
+> * _Dependency_ : N/A
+
+> **ID: UIR2 -- User Profile page**
+> * _Description_ : The user can edit their dog’s profile in order to display updated or different information. This page will display the user's profile data in a form with applicable text fields which can be edited to modify desired information. In addition, users can add or remove photos from the profile. 
+> * _Dependency_ : UIR1
+
+> **ID: UIR3 -- Matchmaking page**
+> * _Description_ : Users will be presented with other local user profiles one at a time and can choose to either approve or skip them. 
+> * _Dependency_ : UIR2
+
+> **ID: UIR4 -- Messaging page**
+> * _Description_ : This page should have two capabilities. One, it will display all matched conversations for a user and if there are enough they should be able to scroll through them.  Second, once a conversation is selected it will be expanded to fit the page and display sent messages on the right and received messages on the left of the page. Users will also have the option to exit the current conversation and select another conversation to expand. 
+> * _Dependency_ : UIR3
+
+> **ID : UIR5 -- Navigation Menu**
+> * _Description_ : The navigation menu will be presented as a header or footer to the entire application and should contain buttons or links to all the pages of the application. It should also indicate which page is currently in use. 
+> * _Dependency_ : N/A
+
+### 3.3 Non-Functional Requirements
+
+> **ID : NFR1 -- Android Studio** 
+> * _Description_  : The ideal use to develop the application. 
+
+> **ID : NFR2 -- Emulator** 
+> * _Description_ : Simulate and test the app being develop in the android studio.
+
+> **ID : NFR3 -- Java** 
+> * _Description_ : The primary programming language used to develop the application.
+
+> **ID : NFR4 -- XML** 
+> * _Description_  : The mark-up language used to develop the UI for the application. 
+
 
 
 
