@@ -163,7 +163,7 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Dependency_ : N/A
 
 > **ID : UIR6 -- Services Page**
-> * _Description_ : This page will have multiple uses as it allows users of the app to find and hire someone to provide dog services. These services will include both sitters/walkers as well as view their profile and that user's profile.
+> * _Description_ : This page will have multiple uses as it allows users of the app to find and hire someone to provide dog services. These services will include both sitters/walkers as well the ability to view their profile and ratings from other dog owner's. If the walker/sitter seems adequate, the user who is hiring can send them a message to discuss further details.
 > * _Dependency_ : N/A
 
 ### 3.3 Non-Functional Requirements
