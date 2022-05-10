@@ -159,6 +159,9 @@ Playpal is designed to provide users with a convenient method of connecting and 
 > **ID : NFR4 -- XML** 
 > * _Description_  : The mark-up language used to develop the UI for the application. 
 
+# WireFrame
+![](https://github.com/Spring2022-CSCI152/Team3/blob/main/Logos/Registration.png)
+
 
 
 
