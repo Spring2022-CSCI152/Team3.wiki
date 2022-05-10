@@ -140,6 +140,10 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Description_ : Users will be able see an Account and About Us page along with a notifications ON/OFF button and Log Out feature
 > * _Dependency_ : N/A
 
+> **ID : FR9 -- Filtering Option**
+> * _Description_ : Users will be able to filter their dog matchmaking by age, energy level, weight, distance, and even the breed.
+> * _Dependency_ : N/A
+
 ### 3.2 UI Requirements
 
 > **ID: UIR1 -- User Authentication/Registration page**
