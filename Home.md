@@ -162,6 +162,10 @@ All dog owners are the target audience of this application. Any dog can benefit 
 > * _Description_ : The navigation menu will be presented as a header or footer to the entire application and should contain buttons or links to all the pages of the application. It should also indicate which page is currently in use. 
 > * _Dependency_ : N/A
 
+> **ID : UIR6 -- Services Page**
+> * _Description_ : This page will have multiple uses as it allows users of the app to find and hire someone to provide dog services. These services will include both sitters/walkers as well as view their profile and that user's profile.
+> * _Dependency_ : N/A
+
 ### 3.3 Non-Functional Requirements
 
 > **ID : NFR1 -- Android Studio** 
